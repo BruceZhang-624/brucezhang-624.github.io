@@ -252,6 +252,38 @@ html[data-theme="dark"] .avatar { box-shadow: none; }
   text-decoration: none;
 }
 
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Link icons: brand logos are filled, generic ones are line drawings */
+.profile-links .icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.profile-links .icon-line {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon-email { color: var(--muted); }
+.icon-scholar { fill: #4285f4; }
+.icon-orcid { fill: #a6ce39; }
+.icon-linkedin { fill: #0a66c2; }
+.icon-yale { color: var(--accent); }
+
+.profile-links a:hover .icon-email { color: var(--accent); }
+
+html[data-theme="dark"] .icon-scholar { fill: #6ea2f7; }
+html[data-theme="dark"] .icon-linkedin { fill: #4d9de0; }
+
 /* ---------- Sections ---------- */
 
 .section { padding: 36px 0 12px; }

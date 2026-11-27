@@ -33,6 +33,9 @@ Papers without a figure can use a venue tile: `<div class="pub-thumb" aria-hidde
 
 **Add a CV.** Put the PDF at `files/cv.pdf` and uncomment the CV link in the intro.
 
+**After changing CSS or JS,** bump the `?v=` date on the `style.css` and `main.js` links in `index.html`
+so returning visitors don't get a cached old copy.
+
 ## Preview locally
 
 ```
